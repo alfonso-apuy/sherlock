@@ -15,10 +15,12 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Lobsters
 LushStories
 ObservableHQ
 Odysee
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -28,9 +30,12 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
+Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
