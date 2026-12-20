@@ -4,25 +4,25 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
+F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
-Itch.io
 Kongregate
 Linktree
-LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Pornhub
 Rarible
@@ -50,4 +50,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
