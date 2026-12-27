@@ -3,8 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -18,7 +16,6 @@ Instapaper
 Kongregate
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -45,5 +42,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
