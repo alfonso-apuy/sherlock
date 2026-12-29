@@ -4,16 +4,16 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Audiojungle
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
-HackerOne
+Gravatar
 Hashnode
 Hubski
 Instapaper
@@ -32,7 +32,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -40,11 +39,13 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
+eintracht
 fixya
 hunting
 igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
 xHamster
